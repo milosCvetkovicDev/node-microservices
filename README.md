@@ -1,4 +1,4 @@
-# node-microservices
+# node-microservices: Nx monorepo with NestJS, React, Kong, Kubernetes and Terraform
 
 Nx monorepo reference for running NestJS + React verticals behind Kong on Kubernetes, with Terraform-provisioned infrastructure and an Nx-affected CI pipeline.
 
@@ -41,6 +41,10 @@ npx nx affected -t test lint
 
 Environment variables are documented per app — copy the `.env.example` files and fill in your own values. Nothing in this repo assumes real credentials.
 
+## Related
+
+[nx-mcps](https://github.com/milosCvetkovicDev/nx-mcps), an Nx workspace for MCP servers. More projects at [miloscvetkovic.dev](https://miloscvetkovic.dev) and [github.com/milosCvetkovicDev](https://github.com/milosCvetkovicDev).
+
 ## License
 
-MIT
+[MIT](LICENSE)
